@@ -1,0 +1,11 @@
+Members of the Open Mapping team at Microsoft
+
+[jharpster](https://www.openstreetmap.org/user/jharpster)
+
+[alexkaz](https://www.openstreetmap.org/user/alexkaz)
+
+[heriotto](http://www.openstreetmap.org/user/herriotto)
+
+[spjaquisk](http://www.openstreetmap.org/user/spjaquish)
+
+[alixhartmann](http://www.openstreetmap.org/user/alixhartmann)
