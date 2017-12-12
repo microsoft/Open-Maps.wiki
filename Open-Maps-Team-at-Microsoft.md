@@ -9,3 +9,5 @@ Members of the Open Mapping team at Microsoft
 [spjaquish](http://www.openstreetmap.org/user/spjaquish)
 
 [alixhartmann](http://www.openstreetmap.org/user/alixhartmann)
+
+[BrakoNe](https://www.openstreetmap.org/user/BrackoNe)
