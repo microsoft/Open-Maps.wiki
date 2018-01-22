@@ -13,3 +13,7 @@ Members of the Open Mapping team at Microsoft
 [BrakoNe](https://www.openstreetmap.org/user/BrackoNe)
 
 [TimuSumisu](https://www.openstreetmap.org/user/TimuSumisu)
+
+[jaecord](https://www.openstreetmap.org/user/jaecord)
+
+[deryadilmen](https://www.openstreetmap.org/user/deryadilmen)
