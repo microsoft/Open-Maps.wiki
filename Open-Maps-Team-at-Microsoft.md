@@ -16,4 +16,12 @@ Members of the Open Mapping team at Microsoft
 
 [jaecord](https://www.openstreetmap.org/user/jaecord)
 
+[DareDJ](https://www.openstreetmap.org/user/DareDJ)
+
+[aleksaJov](https://www.openstreetmap.org/user/aleksaJov)
+
+[magrej](https://www.openstreetmap.org/user/magrej)
+
+[TanjaCokic](https://www.openstreetmap.org/user/TanjaCokic)
+
 [deryadilmen](https://www.openstreetmap.org/user/deryadilmen)
