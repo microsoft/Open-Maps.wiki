@@ -25,3 +25,13 @@ Members of the Open Mapping team at Microsoft
 [TanjaCokic](https://www.openstreetmap.org/user/TanjaCokic)
 
 [deryadilmen](https://www.openstreetmap.org/user/deryadilmen)
+
+[melisramer](https://www.openstreetmap.org/user/melisramer)
+
+[KanaLee](https://www.openstreetmap.org/user/KanaLee)
+
+[xujiayi_1256](https://www.openstreetmap.org/user/xujiayi_1256)
+
+[kfremd](https://www.openstreetmap.org/user/kfremd)
+
+[kwametedros](https://www.openstreetmap.org/user/kwametedros)
