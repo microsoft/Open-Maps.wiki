@@ -35,3 +35,7 @@ Members of the Open Mapping team at Microsoft
 [kfremd](https://www.openstreetmap.org/user/kfremd)
 
 [kwametedros](https://www.openstreetmap.org/user/kwametedros)
+
+[shawat94](https://www.openstreetmap.org/user/shawat94)
+
+[markm851003](https://www.openstreetmap.org/user/markm851003)
