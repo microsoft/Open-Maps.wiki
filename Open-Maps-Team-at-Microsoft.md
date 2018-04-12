@@ -2,8 +2,6 @@ Members of the Open Mapping team at Microsoft
 
 [jharpster](https://www.openstreetmap.org/user/jharpster)
 
-[alexkaz](https://www.openstreetmap.org/user/alexkaz)
-
 [herriotto](http://www.openstreetmap.org/user/herriotto)
 
 [spjaquish](http://www.openstreetmap.org/user/spjaquish)
