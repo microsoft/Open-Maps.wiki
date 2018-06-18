@@ -37,3 +37,5 @@ Members of the Open Mapping team at Microsoft
 [markm851003](https://www.openstreetmap.org/user/markm851003)
 
 [nathan206](https://www.openstreetmap.org/user/nathan206)
+
+[rprescott](https://www.openstreetmap.org/user/rprescott)
