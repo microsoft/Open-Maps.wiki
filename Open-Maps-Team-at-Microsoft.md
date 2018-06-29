@@ -20,8 +20,6 @@ Members of the Open Mapping team at Microsoft
 
 [magrej](https://www.openstreetmap.org/user/magrej)
 
-[TanjaCokic](https://www.openstreetmap.org/user/TanjaCokic)
-
 [melisramer](https://www.openstreetmap.org/user/melisramer)
 
 [KanaLee](https://www.openstreetmap.org/user/KanaLee)
