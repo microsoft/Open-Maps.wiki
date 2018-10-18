@@ -45,3 +45,5 @@ Members of the Open Mapping team at Microsoft
 [Misa_zumba](https://www.openstreetmap.org/user/Misa_zumba)
 
 [miroslavuzice87](https://www.openstreetmap.org/user/miroslavuzice87)
+
+[cforin](https://www.openstreetmap.org/user/cforin)
