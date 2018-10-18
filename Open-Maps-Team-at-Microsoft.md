@@ -47,3 +47,5 @@ Members of the Open Mapping team at Microsoft
 [miroslavuzice87](https://www.openstreetmap.org/user/miroslavuzice87)
 
 [cforin](https://www.openstreetmap.org/user/cforin)
+
+[Aleksandar%20Matejevic](https://www.openstreetmap.org/user/Aleksandar%20Matejevic)
