@@ -51,3 +51,5 @@ Members of the Open Mapping team at Microsoft
 [MBedilion](https://www.openstreetmap.org/user/MBedilion)
 
 [mbela](https://www.openstreetmap.org/user/mbela)
+
+[bmorinaka](https://www.openstreetmap.org/user/bmorinaka)
