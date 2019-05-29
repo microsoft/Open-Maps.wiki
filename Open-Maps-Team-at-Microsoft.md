@@ -56,7 +56,7 @@ Members of the Open Mapping team at Microsoft
 
 [drewmhess](https://www.openstreetmap.org/user/drewmhess)
 
-[Ddolittle86](https://www.openstreetmap.org/user/Ddolittle86)
+[Ddoolittle86](https://www.openstreetmap.org/user/Ddoolittle86)
 
 [dapak](https://www.openstreetmap.org/user/dapak)
 
