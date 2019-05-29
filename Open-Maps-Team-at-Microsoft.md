@@ -63,3 +63,5 @@ Members of the Open Mapping team at Microsoft
 [Brain map](https://www.openstreetmap.org/user/Brain%20Map)
 
 [seaturnr](https://www.openstreetmap.org/user/seaturnr)
+
+[LFord](https://www.openstreetmap.org/user/LFord)
