@@ -1,4 +1,4 @@
-This page outlines government agencies open maps team reached out for approval to use the data. We take the data and identify differences in the OSM data and the received data. We then take the results and try to fill the gaps in OSM data from the approved government data received. 
+This page outlines government agencies open maps team reached out for and received approval to use the data. We take the data and identify differences in the OSM data and the received data. We then take the results and try to fill the gaps in OSM data from the approved government data received. 
 
 
 **CITY, State**|**SOURCE\_URL**
