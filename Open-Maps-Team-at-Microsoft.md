@@ -2,8 +2,6 @@ Members of the Open Mapping team at Microsoft
 
 [herriotto](http://www.openstreetmap.org/user/herriotto)
 
-[alixhartmann](http://www.openstreetmap.org/user/alixhartmann)
-
 [BrackoNe](https://www.openstreetmap.org/user/BrackoNe)
 
 [TimuSumisu](https://www.openstreetmap.org/user/TimuSumisu)
@@ -44,12 +42,6 @@ Members of the Open Mapping team at Microsoft
 
 [Aleksandar%20Matejevic](https://www.openstreetmap.org/user/Aleksandar%20Matejevic)
 
-[MBedilion](https://www.openstreetmap.org/user/MBedilion)
-
-[mbela](https://www.openstreetmap.org/user/mbela)
-
-[bmorinaka](https://www.openstreetmap.org/user/bmorinaka)
-
 [lucsalmons](https://www.openstreetmap.org/user/lucsalmons)
 
 [DavidLiu5059](https://www.openstreetmap.org/user/DavidLiu5059)
@@ -62,6 +54,16 @@ Members of the Open Mapping team at Microsoft
 
 [Brain map](https://www.openstreetmap.org/user/Brain%20Map)
 
-[seaturnr](https://www.openstreetmap.org/user/seaturnr)
+[tyngu](https://www.openstreetmap.org/user/tyngu)
 
-[LFord](https://www.openstreetmap.org/user/LFord)
+[BallaGRR24](https://www.openstreetmap.org/user/BallaGRR24)
+
+[lmscheurer](https://www.openstreetmap.org/user/lmscheurer)
+
+[AndjelaS](https://www.openstreetmap.org/user/AndjelaS)
+
+[PulisakZ](https://www.openstreetmap.org/user/PulisakZ)
+
+[MajaMaravic](https://www.openstreetmap.org/user/MajaMaravic)
+
+[Aleksandar1994](https://www.openstreetmap.org/user/Aleksandar1994)
