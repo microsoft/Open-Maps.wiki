@@ -54,7 +54,7 @@ Members of the Open Mapping team at Microsoft
 
 [Brain map](https://www.openstreetmap.org/user/Brain%20Map)
 
-[tyngu](https://www.openstreetmap.org/user/tyngu)
+[swapnav](https://www.openstreetmap.org/user/swapnav)
 
 [BallaGRR24](https://www.openstreetmap.org/user/BallaGRR24)
 
