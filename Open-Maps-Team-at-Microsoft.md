@@ -1,4 +1,5 @@
 Members of the Open Mapping team at Microsoft
+[GovindHH](https://www.openstreetmap.org/user/GovindHH)
 
 [herriotto](http://www.openstreetmap.org/user/herriotto)
 
