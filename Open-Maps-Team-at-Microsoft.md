@@ -69,3 +69,17 @@ Members of the Open Mapping team at Microsoft
 [MajaMaravic](https://www.openstreetmap.org/user/MajaMaravic)
 
 [Aleksandar1994](https://www.openstreetmap.org/user/Aleksandar1994)
+
+[mcnabbian](https://www.openstreetmap.org/user/KevinWalshe)
+
+[KevinWalshe](https://www.openstreetmap.org/user/KevinWalshe)
+
+[PhillipCarew](https://www.openstreetmap.org/user/PhillipCarew)
+
+[Land-o Calrissian](https://www.openstreetmap.org/user/Land-o%20Calrissian)
+
+[spanda](https://www.openstreetmap.org/user/spanda)
+
+[Heidi_B](https://www.openstreetmap.org/user/Heidi_B)
+
+[Pamposh123](https://www.openstreetmap.org/user/Pamposh123)
