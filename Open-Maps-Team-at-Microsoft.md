@@ -16,17 +16,11 @@ Members of the Open Mapping team at Microsoft
 
 [magrej](https://www.openstreetmap.org/user/magrej)
 
-[melisramer](https://www.openstreetmap.org/user/melisramer)
-
 [KanaLee](https://www.openstreetmap.org/user/KanaLee)
 
 [kfremd](https://www.openstreetmap.org/user/kfremd)
 
 [kwametedros](https://www.openstreetmap.org/user/kwametedros)
-
-[markm851003](https://www.openstreetmap.org/user/markm851003)
-
-[nathan206](https://www.openstreetmap.org/user/nathan206)
 
 [rprescott](https://www.openstreetmap.org/user/rprescott)
 
@@ -45,14 +39,6 @@ Members of the Open Mapping team at Microsoft
 [Aleksandar%20Matejevic](https://www.openstreetmap.org/user/Aleksandar%20Matejevic)
 
 [lucsalmons](https://www.openstreetmap.org/user/lucsalmons)
-
-[DavidLiu5059](https://www.openstreetmap.org/user/DavidLiu5059)
-
-[drewmhess](https://www.openstreetmap.org/user/drewmhess)
-
-[Ddoolittle86](https://www.openstreetmap.org/user/Ddoolittle86)
-
-[dapak](https://www.openstreetmap.org/user/dapak)
 
 [Brain map](https://www.openstreetmap.org/user/Brain%20Map)
 
