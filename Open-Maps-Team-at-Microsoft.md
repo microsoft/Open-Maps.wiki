@@ -71,3 +71,5 @@ Members of the Open Mapping team at Microsoft
 [Pamposh123](https://www.openstreetmap.org/user/Pamposh123)
 
 [Lake Skywalker](https://www.openstreetmap.org/user/Lake%20Skywalker)
+
+[borovac](https://www.openstreetmap.org/user/borovac)
