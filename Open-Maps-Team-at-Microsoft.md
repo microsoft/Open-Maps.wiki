@@ -73,3 +73,26 @@ Members of the Open Mapping team at Microsoft
 [Lake Skywalker](https://www.openstreetmap.org/user/Lake%20Skywalker)
 
 [borovac](https://www.openstreetmap.org/user/borovac)
+
+[PKapoor](https://www.openstreetmap.org/user/PKapoor)
+
+[kmohankota](https://www.openstreetmap.org/user/kmohankota)
+
+[sansmapper](https://www.openstreetmap.org/user/sansmapper)
+
+[Dacc1](https://www.openstreetmap.org/user/Dacc1)
+
+[mmekala](https://www.openstreetmap.org/user/mmekala)
+
+[Priti25](https://www.openstreetmap.org/user/Priti25)
+
+[rocky2109](https://www.openstreetmap.org/user/rocky2109)
+
+[manoj@123](https://www.openstreetmap.org/user/manoj@123)
+
+[Snalla](https://www.openstreetmap.org/user/Snalla)
+
+[Pavani09](https://www.openstreetmap.org/user/Pavani09)
+
+[Sriosm](https://www.openstreetmap.org/user/Sriosm)
+
