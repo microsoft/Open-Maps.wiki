@@ -60,8 +60,6 @@ Members of the Open Mapping team at Microsoft
 
 [KevinWalshe](https://www.openstreetmap.org/user/KevinWalshe)
 
-[PhillipCarew](https://www.openstreetmap.org/user/PhillipCarew)
-
 [Land-o Calrissian](https://www.openstreetmap.org/user/Land-o%20Calrissian)
 
 [spanda](https://www.openstreetmap.org/user/spanda)
